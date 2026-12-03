@@ -58,6 +58,7 @@ public class ReviewSummary {
                 count++;
             }
         }
+        System.out.println("Test");
         return count;
     }
 }
